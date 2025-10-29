@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Lab 4a - Q2</title>
+</head>
+<body>
+
+    <input type="text" id="userInput" placeholder="Enter a number"> 
+    <button onclick="checkInput()">Check</button> 
+    
+    <script>
+        function checkInput() {
+            // Get the value from the input field
+            let inputVal = document.getElementById("userInput").value;
+
+            // Check if the input is not a number or is empty [cite: 12]
+            if (isNaN(inputVal) || inputVal.trim() === "") {
+                alert("Please insert a number!"); // [cite: 12]
+            } 
+                else {
+                // Convert the value to a number
+                let num = Number(inputVal);
+
+                // Check if the number is lower than 10 
+                if (num < 10) {
+                    alert("The number is lower than 10"); // 
+                } else {
+                    // This handles numbers 10 and higher
+                    alert("The number is higher than 10"); // 
+                }
+            }
+        }
+    </script>
+
+</body>
+</html>
